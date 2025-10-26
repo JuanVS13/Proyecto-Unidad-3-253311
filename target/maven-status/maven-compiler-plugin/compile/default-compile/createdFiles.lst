@@ -1,0 +1,8 @@
+servlets\SvSignUp.class
+models\Character.class
+servlets\SvLogin.class
+com\mycompany\proyectounidad3_253311\JakartaRestConfiguration.class
+filtros\AuthFilter.class
+models\Usuario.class
+com\mycompany\proyectounidad3_253311\resources\JakartaEE11Resource.class
+servlets\SvCharacters.class
